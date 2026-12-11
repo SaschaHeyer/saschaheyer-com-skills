@@ -21,12 +21,13 @@ Or clone the repo and copy individual folders from `skills/` into your agent's s
 | [`nb3-sprite-sheets`](./skills/nb3-sprite-sheets/SKILL.md) | 3x3 and 4x4 animated sprite sheets and icon packs with native RGBA transparency (`background: "transparent"`), alpha-noise cleanup, uniform scale normalization, WebP compression, and high-DPI `<canvas>` playback. | [Log 02: Creating website assets with Nano Banana 3](https://saschaheyer.com/log/creating-website-assets-with-nano-banana-3) |
 | [`nb3-growing-plant-pricing`](./skills/nb3-growing-plant-pricing/SKILL.md) | 16-frame progressive growth animations (like a potted flower plant sprouting across pricing tiers) with native RGBA transparency, bottom-center base registration so grounded objects never jump, tier state machines, and Canvas particle bursts. | [Log 03: Growing flowers for a pricing section](https://saschaheyer.com/log/growing-flowers-for-a-pricing-section) |
 | [`nb3-parallax-night-to-day`](./skills/nb3-parallax-night-to-day/SKILL.md) | 4-layer pixel-registered parallax heroes decomposed from one master image with automatic background inpainting, pixel-locked Night-to-Day relighting via image editing, WebP compression, and 60 fps React/CSS cross-fading. | [Log 04: Night-to-Day parallax hero from one image](https://saschaheyer.com/log/night-to-day-parallax-hero-from-one-image) |
+| [`nb3-25d-parallax-reel`](./skills/nb3-25d-parallax-reel/SKILL.md) | 60 fps 2.5D parallax vertical reels (or landscape clips) from one flat image using adaptive 3 to 6 layer native RGBA decomposition, automated alpha/composite QA, true 3D pinhole camera projection, per-layer micro-motion, and 3D atmospheric FX in OpenCV + FFmpeg. | [Log 08: Why 2.5D parallax reels beat AI video](https://saschaheyer.com/log/why-25d-parallax-reels-beat-ai-video) |
 
 ## Requirements
 
-- `GEMINI_API_KEY` environment variable with access to the Gemini Interactions API (`gemini-nano-banana-3`, `Api-Revision: 2026-05-20`)
-- Python 3.10+ with `Pillow` and `numpy` (`pip install Pillow numpy`)
-- `cwebp` (`brew install webp` on macOS) for WebP layer compression
+- `GEMINI_API_KEY` environment variable with access to the Gemini Interactions API (`gemini-nano-banana-3`, `Api-Revision: 2026-05-20`), or Antigravity's built-in Nano Banana 3 image generator
+- Python 3.10+ with `Pillow`, `numpy`, and `opencv-python-headless` (for 2.5D reel rendering)
+- `cwebp` (`brew install webp` on macOS) for WebP layer compression and `ffmpeg` (`brew install ffmpeg`) for 60 fps MP4 encoding
 
 ## Built With These Skills
 
